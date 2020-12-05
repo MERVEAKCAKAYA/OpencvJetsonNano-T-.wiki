@@ -1,10 +1,12 @@
 <h1><b>NVIDIA JETSON NANO OPENCV + CUDA</b></h1>
 
-<p>Bu bölüm, NVIDIA Jetson Nano Geliştirici Kitinde CUDA desteğiyle OpenCV'nin nasıl kurulup kullanılacağını adım adım açıklayacaktır.</p>
+
 
 <img src="https://github.com/MERVEAKCAKAYA/ComparisonImages/blob/main/A.png?raw=true">
+
 <br></br>
 
+<p>Bu bölüm, NVIDIA Jetson Nano Geliştirici Kitinde CUDA desteğiyle OpenCV'nin nasıl kurulup kullanılacağını adım adım açıklayacaktır.</p>
 <p>Adımlara başlamadan önce, L4T 32.2.1 / JetPack 4.2.2'nin kurulu olduğundan ve tüm bağlantılarınızı doğru şekilde yaptığınızdan emin olun.</p>
 
 <p><b>Adım 1 : </b>
